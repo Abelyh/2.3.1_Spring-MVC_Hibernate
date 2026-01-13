@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="2.3.1_Spring_MVC_Hibernate" name="2.3.1_Spring_MVC_Hibernate" framework="JPA" ormUnit="2.3.1_Spring_MVC_Hibernate:2.3.1_Spring_MVC_Hibernate" defaultDataSourceId="2163de09-f713-481e-b164-73718f0d2f5c" />
+    </persistence-units>
+  </component>
+</project>
