@@ -10,9 +10,9 @@ public interface UserDao {
 
     List<User> getAll();
 
-    void update(Long id, User user);
+    void update(User user);
 
-    void delete(Long id);
+    void delete(User user);
 
     User getById(Long id);
 }
